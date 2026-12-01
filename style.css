@@ -1,0 +1,166 @@
+* {
+         box-sizing: content-box;
+}
+
+body {
+         background-color: hsl(233, 47%, 7%);
+         font-size: 15px;
+         font-family: "Inter", sans-serif;
+         height: 120vh;
+}
+
+main {
+         width: 365px;
+         height: 110vh;
+         display: grid;
+         grid-template-columns: 370px;
+         margin: 5vh auto;
+
+
+}
+
+
+
+
+picture {
+
+         position: relative;
+         display: block;
+}
+
+picture::after {
+         content: "";
+         position: absolute;
+         background-color: hsl(277, 64%, 61%);
+         inset: 0;
+         mix-blend-mode: multiply;
+}
+
+section {
+         width: 90%;
+         height: 40vh;
+
+
+}
+
+img {
+         width: 100%;
+         height: 100%;
+}
+
+aside {
+         width: 90%;
+         height: 90vh;
+         background-color: hsl(244, 37%, 16%);
+}
+
+.companies,
+.templates,
+.queries {
+         width: 70px;
+         height: 60px;
+
+         margin: 5px auto;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+}
+
+
+
+
+.companies h3,
+.templates h3,
+.queries h3 {
+         color: white;
+}
+
+h1,
+p {
+         width: 90%;
+         margin: 26px auto;
+}
+
+h1,
+h3 {
+         color: hsl(0, 0%, 100%);
+}
+
+strong {
+         color: hsl(277, 64%, 61%);
+}
+
+p,
+span {
+         color: hsla(0, 0%, 100%, 0.75) !important;
+}
+
+
+footer {
+         margin-top: 250px;
+}
+
+.attribution {
+         font-size: 0.6875rem;
+         text-align: center;
+}
+
+.attribution a {
+         color: hsl(228, 45%, 44%);
+}
+
+
+
+@media (min-width:768px) {
+
+         body {
+                  height: 100%;
+
+         }
+
+         main {
+                  transition-duration: 0.2s;
+                  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                  width: 800px;
+                  height: 51.5vh;
+                  display: grid;
+                  grid-template-columns: repeat(2, minmax(300px, 450px));
+                  justify-content: center;
+                  margin: 180px auto;
+
+
+
+         }
+
+         section {
+                  grid-column: 2;
+                  grid-row: 1;
+
+                  margin: 0px;
+         }
+
+         img {
+                  width: 100%;
+                  height: 100%;
+         }
+
+         aside {
+                  grid-column: 1;
+                  grid-row: 1;
+                  width: 100%;
+                  height: 100%;
+                  margin: 0px;
+         }
+
+         .parent {
+                  display: flex;
+                  flex-direction: row;
+                  margin-top: 0px;
+         }
+
+         .companies,
+         .templates,
+         .queries {
+                  margin-top: 3px;
+         }
+}
